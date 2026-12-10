@@ -27,4 +27,4 @@ Unsupervised news article categorization using **Transformer embeddings** + **K-
 1. Go to the **Setup & Train** tab
 2. Upload `news_articles.csv` (and optionally `news_article_labels.csv`)
 3. Click **Train Model**
-4. Use **Semantic Search** or **Classify Article** tabs
+4. Use **Semantic Search** or **Classify Article** tabs.....
